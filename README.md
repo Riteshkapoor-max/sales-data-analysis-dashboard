@@ -97,7 +97,7 @@ Through this project, I strengthened my skills in:
 ---
 
 ## 📷 Dashboard Preview
-https://github.com/Riteshkapoor-max/sales-data-analysis-dashboard/tree/main
+https://github.com/Riteshkapoor-max/sales-data-analysis-dashboard/commit/eb118f704b06437ebdd343fb8790e74f8a6fd3b0
 
 
 
