@@ -98,13 +98,8 @@ Through this project, I strengthened my skills in:
 
 ## 📷 Dashboard Preview
 
-> Add your dashboard screenshot here.
 
-```md
-![Sales Dashboard]("C:\Users\Hp\Pictures\Screenshots\Screenshot 2026-06-08 185801.png")
-```
 
----
 
 ## 🤝 Connect With Me
 
